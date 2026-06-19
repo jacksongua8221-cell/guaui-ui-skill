@@ -1,12 +1,20 @@
-# Guaui UI Skill（$ui）
+# Guaui UI Skill（$ui）｜Codex 全局 UI 架构 Skill
 
-这是一个给 Codex 用的全局 UI 架构 Skill。它的调用命令是：
+Guaui 是一个给 Codex 用的全局 UI 架构 Skill，专门解决 AI 做 UI 容易“模板化、AI 味重、不像真实产品”的问题。它适合做企业官网、SaaS 官网、App UI、小程序 UI、后台管理系统、医疗 App、金融 App、AI 产品官网和旧 UI 改造。
+
+调用命令：
 
 ```text
 $ui
 ```
 
 你可以把它理解成一个“UI 方向盘”：不是让 AI 一上来就乱写页面，而是先帮 AI 判断你要做什么界面、该参考什么风格、先出预览图/方向，再开始实现，最后再检查有没有“AI 味”。
+
+## 关键词
+
+Codex Skill、Codex UI Skill、AI UI 设计、AI 做 UI、UI 架构、UI 工作流、Product Design、Stitch、企业官网设计、SaaS 官网、App UI、小程序 UI、后台管理系统、医疗 App UI、金融 App UI、AI 产品官网、Mobbin、Saaspo、21st.dev、Craftwork。
+
+English keywords: Codex skill, AI UI design, UI architecture, product design workflow, SaaS landing page, app UI, dashboard UI, healthcare UI, finance UI, mini program UI, anti AI-looking UI.
 
 ## 先说痛点
 
@@ -29,6 +37,14 @@ Guaui 的思路很简单：
 4. 实现完成后，再按清单检查：有没有 AI 味、手机端是否正常、按钮和文字是否挤在一起、状态是否完整。
 
 也就是说，它不是只追求“炫”，而是让不同类型的产品长得像它本来该有的样子。
+
+## 核心特点
+
+- 先定 UI 方向，再写代码：减少返工。
+- 先出预览图或方向稿：用户确认后再实现。
+- 按产品类型选参考：官网、SaaS、App、小程序、医疗、金融、后台不会混成一种风格。
+- 内置反 AI 味检查：避免默认紫蓝渐变、发光卡片、卡片套卡片和空洞大标题。
+- 小白可安装：自带中文 `GuauiSkillInstaller.exe`，可以一键迁移到 Codex 技能目录。
 
 ## 适合做什么
 
@@ -105,3 +121,7 @@ $ui 做一个 SaaS 官网，参考 Saaspo 和 21st.dev，先定方向再写代�
 ## 一句话总结
 
 Guaui 让 Codex 做 UI 时先想清楚“像什么、给谁用、该怎么落地”，再开始动手，减少模板味和 AI 味。
+
+## Search / SEO
+
+Guaui UI Skill is a Chinese-first global UI architecture workflow for Codex. It helps Codex design and build less generic AI UI by routing website, SaaS, mobile app, mini program, dashboard, healthcare, finance, and product UI tasks through references, preview, implementation, and final review.
