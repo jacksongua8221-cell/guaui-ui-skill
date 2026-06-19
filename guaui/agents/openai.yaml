@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guaui UI Architecture"
+  short_description: "UI architecture routes, previews, and references."
+  default_prompt: "Use $ui to choose the right UI style, reference sources, preview direction, and implementation skill before building."
